@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coming Soon - Joyfully Present Life Coaching</title>
+    <!-- Google Fonts: Dancing Script & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Dancing+Script:wght@700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #2C4A3E;
+            --accent: #D4A373;
+            --bg-soft: #F9F6F0;
+            --text-dark: #2B2D42;
+            --white: #FFFFFF;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Plus Jakarta Sans', sans-serif; }
+        body { background-color: var(--bg-soft); color: var(--text-dark); display: flex; flex-direction: column; min-height: 100vh; justify-content: space-between; }
+        
+        /* Main Container */
+        .coming-soon-container { max-width: 800px; margin: auto; padding: 3rem 1.5rem; text-align: center; }
+        
+        /* Logo & Brand Style */
+        .brand { display: flex; flex-direction: column; align-items: center; gap: 1rem; margin-bottom: 3rem; }
+        .brand img { height: 70px; width: auto; }
+        .brand-name { font-family: 'Dancing Script', cursive; font-size: 2.8rem; color: var(--primary); font-weight: 700; line-height: 1.1; }
+        
+        /* Typography */
+        .badge { display: inline-block; background: #E3EDE8; color: var(--primary); font-weight: 600; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 2px; padding: 6px 16px; border-radius: 50px; margin-bottom: 1.5rem; }
+        h1 { font-size: 3rem; color: var(--primary); font-weight: 700; margin-bottom: 1.2rem; line-height: 1.2; }
+        h1 span { font-family: 'Dancing Script', cursive; font-size: 3.5rem; color: var(--accent); font-weight: 700; }
+        p { font-size: 1.15rem; color: #555; margin-bottom: 2.5rem; max-width: 600px; margin-left: auto; margin-right: auto; line-height: 1.6; }
+        
+        /* Form Box */
+        .form-container { background: var(--white); padding: 2rem; border-radius: 20px; box-shadow: 0 10px 30px rgba(44, 74, 62, 0.05); max-width: 500px; margin: 0 auto 3rem auto; }
+        .form-container h2 { font-size: 1.1rem; font-weight: 600; margin-bottom: 1rem; color: var(--text-dark); }
+        .signup-form { display: flex; gap: 10px; }
+        .signup-form input[type="email"] { flex: 1; padding: 14px 20px; border: 1px solid #DDD; border-radius: 50px; font-size: 1rem; outline: none; transition: border 0.3s; }
+        .signup-form input[type="email"]:focus { border-color: var(--primary); }
+        .btn-submit { background-color: var(--primary); color: var(--white); border: none; padding: 14px 28px; border-radius: 50px; font-weight: 600; font-size: 1rem; cursor: pointer; transition: background 0.3s; white-space: nowrap; }
+        .btn-submit:hover { background-color: #1e332a; }
+
+        /* Footer */
+        footer { padding: 2rem; text-align: center; font-size: 0.9rem; color: #888; border-top: 1px solid rgba(0,0,0,0.05); }
+
+        @media(max-width: 576px) {
+            h1 { font-size: 2.2rem; }
+            h1 span { font-size: 2.6rem; }
+            .signup-form { flex-direction: column; }
+            .brand-name { font-size: 2.2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <main class="coming-soon-container">
+        <!-- Logo and Business Name Section -->
+        <div class="brand">
+            <img src="logo.png" alt="Joyfully Present Life Coaching Logo">
+            <div class="brand-name">Joyfully Present Life Coaching</div>
+        </div>
+
+        <span class="badge">Coming Soon</span>
+        <h1>Something beautiful is <span>on the horizon.</span></h1>
+        <p>We are crafting a peaceful space to help you clear mental clutter, embrace the present moment, and live with joyful intention.</p>
+
+        <!-- Newsletter / Launch Notification Signup Box -->
+        <div class="form-container">
+            <h2>Be the first to know when we launch and get exclusive early access:</h2>
+            <form class="signup-form" action="#" method="POST">
+                <input type="email" placeholder="Enter your email address" required aria-label="Email address">
+                <button type="submit" class="btn-submit">Notify Me</button>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        &copy; 2026 Joyfully Present Life Coaching L.L.C. All rights reserved.
+    </footer>
+
+</body>
