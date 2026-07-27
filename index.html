@@ -33,14 +33,11 @@
         h1 span { font-family: 'Dancing Script', cursive; font-size: 3.5rem; color: var(--accent); font-weight: 700; }
         p { font-size: 1.15rem; color: #555; margin-bottom: 2.5rem; max-width: 600px; margin-left: auto; margin-right: auto; line-height: 1.6; }
         
-        /* Form Box */
-        .form-container { background: var(--white); padding: 2rem; border-radius: 20px; box-shadow: 0 10px 30px rgba(44, 74, 62, 0.05); max-width: 500px; margin: 0 auto 3rem auto; }
-        .form-container h2 { font-size: 1.1rem; font-weight: 600; margin-bottom: 1rem; color: var(--text-dark); }
-        .signup-form { display: flex; gap: 10px; }
-        .signup-form input[type="email"] { flex: 1; padding: 14px 20px; border: 1px solid #DDD; border-radius: 50px; font-size: 1rem; outline: none; transition: border 0.3s; }
-        .signup-form input[type="email"]:focus { border-color: var(--primary); }
-        .btn-submit { background-color: var(--primary); color: var(--white); border: none; padding: 14px 28px; border-radius: 50px; font-weight: 600; font-size: 1rem; cursor: pointer; transition: background 0.3s; white-space: nowrap; }
-        .btn-submit:hover { background-color: #1e332a; }
+        /* Email Action Box */
+        .form-container { background: var(--white); padding: 2.5rem 2rem; border-radius: 20px; box-shadow: 0 10px 30px rgba(44, 74, 62, 0.05); max-width: 500px; margin: 0 auto 3rem auto; }
+        .form-container h2 { font-size: 1.2rem; font-weight: 600; margin-bottom: 1.5rem; color: var(--text-dark); line-height: 1.4; }
+        .btn-email { background-color: var(--primary); color: var(--white); text-decoration: none; padding: 16px 32px; border-radius: 50px; font-weight: 600; font-size: 1.05rem; cursor: pointer; transition: background 0.3s; display: inline-block; width: 100%; box-shadow: 0 4px 12px rgba(44, 74, 62, 0.15); }
+        .btn-email:hover { background-color: #1e332a; }
 
         /* Footer */
         footer { padding: 2rem; text-align: center; font-size: 0.9rem; color: #888; border-top: 1px solid rgba(0,0,0,0.05); }
@@ -48,7 +45,6 @@
         @media(max-width: 576px) {
             h1 { font-size: 2.2rem; }
             h1 span { font-size: 2.6rem; }
-            .signup-form { flex-direction: column; }
             .brand-name { font-size: 2.2rem; }
         }
     </style>
@@ -66,18 +62,19 @@
         <h1>Something beautiful is <span>on the horizon.</span></h1>
         <p>We are crafting a peaceful space to help you clear mental clutter, embrace the present moment, and live with joyful intention.</p>
 
-        <!-- Newsletter / Launch Notification Signup Box -->
+        <!-- Pre-filled Mailto Contact Box -->
         <div class="form-container">
-            <h2>Be the first to know when we launch and get exclusive early access:</h2>
-            <form class="signup-form" action="#" method="POST">
-                <input type="email" placeholder="Enter your email address" required aria-label="Email address">
-                <button type="submit" class="btn-submit">Notify Me</button>
-            </form>
+            <h2>Have questions or want to know our official opening date?</h2>
+            <!-- Note: Replace hello@joyfullypresent.com with your actual email address below -->
+            <a href="mailto:hello@://joyfullypresent.com about Joyfully Present Opening &body=Hi Joyfully Present Team,%0D%0A%0D%0AI stumbled across your preview page and love what you are building. Could you let me know when you plan to officially open for coaching? %0D%0A%0D%0AThanks!" class="btn-email">
+                Click to Send Us an Email
+            </a>
         </div>
     </main>
 
     <footer>
-        &copy; 2026 Joyfully Present Life Coaching L.L.C. All rights reserved.
+        &copy; 2026 Joyfully Present Life Coaching. All rights reserved.
     </footer>
 
 </body>
+</html>
